@@ -559,7 +559,7 @@ prerequisites_ps4() {
 }
 
 prerequisites_ps5() {
-    build_elfldr ps5 build/ps5/elfldr-ps5.elf:elfldr-ps5.elf &&
+    build_elfldr ps5 build/ps5/elfldr_nxg-ps5.elf:elfldr-ps5.elf &&
         build_services ps5 &&
         FORCE=0 fetch_release "$KSTUFF_NG_REPO" kstuff.elf "$ASSET_DIR/kstuff-ng.elf" &&
         require_assets elfldr-ps5.elf ftpsrv.elf klogsrv.elf websrv.elf shsrv.elf rpcsrv.elf gdbsrv.elf \
